@@ -21,6 +21,14 @@ Automatikus frissítés	10 másodperc
 Mobilbarát, sötét felület	✅
 Nyomtatóvezérlés	Még nincs
 
+▶️ Nyomtatás indítása	Az SD kártyán lévő .3mf fájlból: plate, AMS és kalibrációs opciók	Választható fájllista a nyomtatóról
+⏸️ Szünet és folytatás	A HA gomb entitásaival	Moonraker API-val
+⏹️ Leállítás	Megerősítés után	Megerősítés után
+📷 Kamera	HA camera proxy, kb. 2,5 másodpercenként frissül	A Mainsail webkamera pillanatképei
+🧵 AMS	Szín, típus, maradék %, aktív tálca	–
+📊 Statisztika	Saját SQLite napló	Moonraker előzmények
+
+
 A Mainsail a Moonraker API-t használja a Klipper nyomtatókkal történő kommunikációhoz
 
 Fontos!!
