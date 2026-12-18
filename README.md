@@ -22,3 +22,9 @@ Mobilbarát, sötét felület	✅
 Nyomtatóvezérlés	Még nincs
 
 A Mainsail a Moonraker API-t használja a Klipper nyomtatókkal történő kommunikációhoz
+
+Fontos!!
+
+A Bambu P1S-hez a Home Assistant Bambu Lab integrációja szükséges.
+
+A program kódját ellenőriztem Python-szintaktikai szempontból, de a tényleges nyomtatókapcsolatokat a saját hálózatodon kell kipróbálni.
